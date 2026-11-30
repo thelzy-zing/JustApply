@@ -1,4 +1,185 @@
 
+## 2026-11-30 20:03:48
+
+### [https://www.janestreet.com/join-jane-street/open-roles/?type=internship&location=singapore](https://www.janestreet.com/join-jane-street/open-roles/?type=internship&location=singapore)
+
+**Changes detected!**
+
+```diff
+--- old.txt
++++ new.txt
+@@ -83,9 +83,9 @@
+ Internship
+ LOCATION
+ All Locations
+-London
+ Hong Kong
+ New York
++London
+ Singapore
+ Chicago
+ Austin
+@@ -156,9 +156,9 @@
+ Internship
+ LOCATION
+ All Locations
+-London
+ Hong Kong
+ New York
++London
+ Singapore
+ Chicago
+ Austin
+```
+
+---
+### [https://jobs.apple.com/en-us/search?location=singapore-SGP&team=internships-STDNT-INTRN](https://jobs.apple.com/en-us/search?location=singapore-SGP&team=internships-STDNT-INTRN)
+
+**Changes detected!**
+
+```diff
+--- old.txt
++++ new.txt
+@@ -12,7 +12,6 @@
+ Home
+ Accessories
+ Quick Links
+-Apple Store Black Friday Event
+ Find a Store
+ Order Status
+ Apple Upgrade
+@@ -39,7 +38,6 @@
+ Switch from PC to Mac
+ Shop Mac
+ Shop Mac
+-Apple Store Black Friday Event
+ Help Me Choose
+ Mac Accessories
+ Apple Upgrade
+@@ -70,7 +68,6 @@
+ Compare iPad
+ Shop iPad
+ Shop iPad
+-Apple Store Black Friday Event
+ iPad Accessories
+ Apple Upgrade
+ Apple Trade In
+@@ -99,7 +96,6 @@
+ Switch from Android
+ Shop iPhone
+ Shop iPhone
+-Apple Store Black Friday Event
+ iPhone Accessories
+ Apple Upgrade
+ Apple Trade In
+@@ -129,7 +125,6 @@
+ Why Apple Watch
+ Shop Watch
+ Shop Apple Watch
+-Apple Store Black Friday Event
+ Apple Watch Bands
+ Apple Watch Accessories
+ Apple Upgrade
+@@ -167,7 +162,6 @@
+ AirPods Max 2
+ Compare AirPods
+ Shop AirPods
+-Apple Store Black Friday Event
+ Shop AirPods 5
+ Shop AirPods Pro 3
+ Shop AirPods Max 2
+@@ -187,7 +181,6 @@
+ HomePod mini 2
+ Shop Home
+ Shop Home
+-Apple Store Black Friday Event
+ Shop Apple Home Collection
+ Shop Home Accessories
+ Personal Setup
+@@ -228,7 +221,6 @@
+ AirTag
+ Beats
+ Shop by Category
+-Apple Store Black Friday Event
+ Headphones & Speakers
+ Chargers & Adapters
+ Smart Home Essentials
+```
+
+---
+### [https://www.citadel.com/careers/open-opportunities?experience-filter=internships&loca tion-filter=singapore&selected-job-sections=388,389,387,390&current_page=1&sort_order=DESC&per_page=10&action=careers_listing_filter](https://www.citadel.com/careers/open-opportunities?experience-filter=internships&loca tion-filter=singapore&selected-job-sections=388,389,387,390&current_page=1&sort_order=DESC&per_page=10&action=careers_listing_filter)
+
+**Changes detected!**
+
+```diff
+--- old.txt
++++ new.txt
+@@ -5,7 +5,7 @@
+ Verification successful. Waiting for www.citadel.com to respond
+ Enable JavaScript and cookies to continue
+ Ray ID:
+-a622da5edf5ef42e
++a62c73535b24f068
+ Performance and Security by
+ Cloudflare
+ Privacy
+```
+
+---
+### [https://opengovernmentproducts.recruitee.com/?jobs-c88dea0d%5Bcountry%5D%5B%5D=SG&jobs-c88dea0d%5Bcity%5D%5B%5D=Singapore&jobs-c88dea0d%5Btab%5D=Software%20Engineering](https://opengovernmentproducts.recruitee.com/?jobs-c88dea0d%5Bcountry%5D%5B%5D=SG&jobs-c88dea0d%5Bcity%5D%5B%5D=Singapore&jobs-c88dea0d%5Btab%5D=Software%20Engineering)
+
+**Changes detected!**
+
+```diff
+--- old.txt
++++ new.txt
+@@ -5,7 +5,7 @@
+ Verification successful. Waiting for careers.open.gov.sg to respond
+ Enable JavaScript and cookies to continue
+ Ray ID:
+-a622dacecb57f70b
++a62c73c2c91d6bae
+ Performance and Security by
+ Cloudflare
+ Privacy
+```
+
+---
+### [https://careers.jpmorgan.com/us/en/students/programs?search=&tags=location__AsiaPacific__Singapore](https://careers.jpmorgan.com/us/en/students/programs?search=&tags=location__AsiaPacific__Singapore)
+
+**Changes detected!**
+
+```diff
+--- old.txt
++++ new.txt
+@@ -183,6 +183,11 @@
+ prev
+ next
+ School Programs & Apprenticeships
++Customer Service Apprenticeship
++United Kingdom
++Kickstart your customer service career alongside experts in the retail finance sector as you pursue an industry-recognised qualification.
++View role details
++School Programs & Apprenticeships
+ Traineeship Program in Sydney
+ Australia
+ Launch a dynamic career in this two-year professional training program that offers top business development resources and global reach.
+@@ -206,11 +211,6 @@
+ Software Engineering Apprenticeship
+ United Kingdom
+ Start your career in technology and earn your degree in BSc Software Development on this four year program. You will learn in a hands-on environment what it’s like to be part of a team working with and developing new cutting edge technologies.
+-View role details
+-School Programs & Apprenticeships
+-Customer Service Apprenticeship
+-United Kingdom
+-Kickstart your customer service career alongside experts in the retail finance sector as you pursue an industry-recognised qualification.
+ View role details
+ School Programs & Apprenticeships
+ Technology Degree Apprenticeship Program
+```
+
+---
+
 ## 2026-11-29 16:06:23
 
 ### [https://optiver.com/working-at-optiver/career-opportunities/?_gl=1*x7c8ib*_up*MQ..*_ga*MTA5OTMxMjk3Mi4xNzQ1NjQxMDk2*_ga_YMLN3CLJVE*MTc0NTY0MTA5NS4xLjEuMTc0NTY0MTA5OC4wLjAuMA..&numberposts=10&paged=1&office=singapore&level=internship](https://optiver.com/working-at-optiver/career-opportunities/?_gl=1*x7c8ib*_up*MQ..*_ga*MTA5OTMxMjk3Mi4xNzQ1NjQxMDk2*_ga_YMLN3CLJVE*MTc0NTY0MTA5NS4xLjEuMTc0NTY0MTA5OC4wLjAuMA..&numberposts=10&paged=1&office=singapore&level=internship)
