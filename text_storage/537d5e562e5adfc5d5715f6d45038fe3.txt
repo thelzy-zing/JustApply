@@ -87,8 +87,8 @@ New York
 Hong Kong
 London
 Singapore
-Chicago
 Austin
+Chicago
 Singapore
 DEPARTMENT
 All Departments
@@ -160,8 +160,8 @@ New York
 Hong Kong
 London
 Singapore
-Chicago
 Austin
+Chicago
 Singapore
 DEPARTMENT
 All Departments
