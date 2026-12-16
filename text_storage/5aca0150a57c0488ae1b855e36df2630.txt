@@ -13,8 +13,7 @@ Company
 Teams
 Office location
 Role type
-0
-filters
+0 filters
 selected
 Clear all filters
 Data Analyst, Intern
@@ -38,9 +37,6 @@ Seattle
 High School Internship, Software Engineering (Summer 2027)
 University
 South San Francisco HQ
-Integration Reliability Engineer Intern, Technical Operations
-Payments
-Singapore
 Integration Reliability Engineer, Technical Operations
 Payments
 Singapore
@@ -77,6 +73,9 @@ Toronto
 PhD Machine Learning Engineer, Intern
 University
 New York
+PhD Machine Learning Engineer, Intern
+University
+Seattle
 1
 2
 3
@@ -202,6 +201,4 @@ United States
 (
 English
 )
-©
-2026
-Stripe, LLC.
+© 2026 Stripe, LLC.
