@@ -1,4 +1,300 @@
 
+## 2026-12-19 13:02:04
+
+### [https://optiver.com/working-at-optiver/career-opportunities/?_gl=1*x7c8ib*_up*MQ..*_ga*MTA5OTMxMjk3Mi4xNzQ1NjQxMDk2*_ga_YMLN3CLJVE*MTc0NTY0MTA5NS4xLjEuMTc0NTY0MTA5OC4wLjAuMA..&numberposts=10&paged=1&office=singapore&level=internship](https://optiver.com/working-at-optiver/career-opportunities/?_gl=1*x7c8ib*_up*MQ..*_ga*MTA5OTMxMjk3Mi4xNzQ1NjQxMDk2*_ga_YMLN3CLJVE*MTc0NTY0MTA5NS4xLjEuMTc0NTY0MTA5OC4wLjAuMA..&numberposts=10&paged=1&office=singapore&level=internship)
+
+**Changes detected!**
+
+```diff
+--- old.txt
++++ new.txt
+@@ -82,31 +82,19 @@
+ Technology
+ Internship
+ Technology
+-FPGA Engineer Intern (Summer 2027 - Austin)
+-Austin
+-Internship
+-Technology
+-Internship
+-Technology
+ Quantitative Trading Internship (Singapore) - 2027
+ Singapore
+ Internship
+ Trading
+ Internship
+ Trading
+-FPGA Engineer Intern (Summer 2027 - Chicago)
+-Chicago
+-Internship
+-Technology
+-Internship
+-Technology
+ Quantitative Trading Internship (Taiwan) - 2027
+ Taipei
+ Internship
+ Trading
+ Internship
+ Trading
+-Showing: 15 / 15
++Showing: 13 / 13
+ Filter
+ 1
+ Filter
+```
+
+---
+### [https://stripe.com/jobs/search?office_locations=Asia+Pacific--Singapore&tags=University](https://stripe.com/jobs/search?office_locations=Asia+Pacific--Singapore&tags=University)
+
+**Changes detected!**
+
+```diff
+--- old.txt
++++ new.txt
+@@ -13,76 +13,80 @@
+ Teams
+ Office location
+ Role type
+-0
+-filters
++0 filters
+ selected
+ Clear all filters
+-Data Analyst, Intern
+-University
++AI Engineer
++Solutions Architect
++Toronto
++AI Engineer
++Solutions Architect
++Atlanta
++AI Engineer
++Solutions Architect
++Chicago
++AI Engineer
++Solutions Architect
+ New York
+-Data Analyst, Intern
+-University
++AI Engineer
++Solutions Architect
+ Seattle
+-Data Analyst, Intern
+-University
++AI Engineer
++Solutions Architect
+ South San Francisco HQ
+-Data Analyst, Intern
+-University
++AI Solutions Program Manager, Finance
++Controllership
++New York
++AI Solutions Program Manager, Finance
++Controllership
++Seattle
++AI Solutions Program Manager, Finance
++Controllership
++South San Francisco HQ
++AI Transformation Lead, Marketing
++Marketing
++Remote in Canada
++AI Transformation Lead, Marketing
++Marketing
+ Toronto
+-Finance & Strategy Analyst Rotational Program
+-Finance & Strategy
++AI Transformation Lead, Marketing
++Marketing
++Chicago
++AI Transformation Lead, Marketing
++Marketing
++New York
++AI Transformation Lead, Marketing
++Marketing
++Remote in United States
++AI Transformation Lead, Marketing
++Marketing
++Seattle
++AI Transformation Lead, Marketing
++Marketing
+ South San Francisco HQ
+-Finance & Strategy Intern
+-Finance & Strategy
+-New York
+-Finance & Strategy Intern
+-Finance & Strategy
+-South San Francisco HQ
+-Financial Data Analyst Intern, Technical Operations
+-Payments
+-Singapore
+-High School Internship, Software Engineering (Summer 2027)
+-University
+-Seattle
+-High School Internship, Software Engineering (Summer 2027)
+-University
+-South San Francisco HQ
+-Integration Reliability Engineer, Technical Operations
+-Payments
+-Singapore
+-Master's Machine Learning Engineer, Intern
+-University
+-Toronto
+-Master's Machine Learning Engineer, Intern
+-University
+-New York
+-Master's Machine Learning Engineer, Intern
+-University
+-Seattle
+-Master's Machine Learning Engineer, Intern
+-University
+-South San Francisco HQ
+-Operations Associate, New Grad (Mexico)
+-Operations
++Account Executive (Commercial Grower, Japan)
++Sales
++Tokyo
++Account Executive (SMB Grower, Japan )
++Sales
++Tokyo
++Account Executive - LATAM (Hunter)
++Sales
+ Mexico City
+-PhD Data Scientist, Intern
+-University
+-Toronto
+-PhD Data Scientist, Intern
+-University
+-New York
+-PhD Data Scientist, Intern
+-University
+-Seattle
+-PhD Data Scientist, Intern
+-University
+-South San Francisco HQ
++Account Executive - Nordics (Hunter)
++Sales
++Stockholm
+ 1
+ 2
+ 3
++4
++5
++6
++…
++62
+ Prev
+-1 of 3
+-3 of 3
++1 of 62
++62 of 62
+ Next
+ Help us improve the conditions for economic growth and prosperity
+ We embrace diverse perspectives, ideas, and backgrounds at Stripe. We’re committed to providing equal employment opportunities for all applicants and employees. Stripe doesn’t discriminate on the basis of any protected characteristic, including race, color, ancestry, national origin, religion (including religious dress), creed, age, disability (mental and physical), sex, gender (including pregnancy, childbirth, breastfeeding, or related medical conditions), sexual orientation, gender identity, gender expression, medical condition, genetic information, family care or medical leave status, marital status, domestic partner status, military and veteran status (including military spouse status), or any other characteristic protected by US federal, state or local laws, or the laws of the country or jurisdiction where you work.
+@@ -124,6 +128,7 @@
+ Treasury
+ Treasury for platforms
+ Usage-based billing
++Vault
+ Solutions
+ Enterprises
+ Startups
+@@ -203,6 +208,4 @@
+ (
+ English
+ )
+-©
+-2026
+-Stripe, LLC.
++© 2026 Stripe, LLC.
+```
+
+---
+### [https://www.janestreet.com/join-jane-street/open-roles/?type=internship&location=singapore](https://www.janestreet.com/join-jane-street/open-roles/?type=internship&location=singapore)
+
+**Changes detected!**
+
+```diff
+--- old.txt
++++ new.txt
+@@ -87,6 +87,7 @@
+ New York
+ Hong Kong
+ Singapore
++Oklahoma
+ Austin
+ Chicago
+ Singapore
+@@ -160,6 +161,7 @@
+ New York
+ Hong Kong
+ Singapore
++Oklahoma
+ Austin
+ Chicago
+ Singapore
+```
+
+---
+### [https://www.citadel.com/careers/open-opportunities?experience-filter=internships&loca tion-filter=singapore&selected-job-sections=388,389,387,390&current_page=1&sort_order=DESC&per_page=10&action=careers_listing_filter](https://www.citadel.com/careers/open-opportunities?experience-filter=internships&loca tion-filter=singapore&selected-job-sections=388,389,387,390&current_page=1&sort_order=DESC&per_page=10&action=careers_listing_filter)
+
+**Changes detected!**
+
+```diff
+--- old.txt
++++ new.txt
+@@ -5,7 +5,7 @@
+ Verification successful. Waiting for www.citadel.com to respond
+ Enable JavaScript and cookies to continue
+ Ray ID:
+-a6be9967bc173d49
++a6c697ed6f1ab2b6
+ Performance and Security by
+ Cloudflare
+ Privacy
+```
+
+---
+### [https://opengovernmentproducts.recruitee.com/?jobs-c88dea0d%5Bcountry%5D%5B%5D=SG&jobs-c88dea0d%5Bcity%5D%5B%5D=Singapore&jobs-c88dea0d%5Btab%5D=Software%20Engineering](https://opengovernmentproducts.recruitee.com/?jobs-c88dea0d%5Bcountry%5D%5B%5D=SG&jobs-c88dea0d%5Bcity%5D%5B%5D=Singapore&jobs-c88dea0d%5Btab%5D=Software%20Engineering)
+
+**Changes detected!**
+
+```diff
+--- old.txt
++++ new.txt
+@@ -5,7 +5,7 @@
+ Verification successful. Waiting for careers.open.gov.sg to respond
+ Enable JavaScript and cookies to continue
+ Ray ID:
+-a6be99cdf9cd3d1b
++a6c6985678f55f67
+ Performance and Security by
+ Cloudflare
+ Privacy
+```
+
+---
+### [https://careers.jpmorgan.com/us/en/students/programs?search=&tags=location__AsiaPacific__Singapore](https://careers.jpmorgan.com/us/en/students/programs?search=&tags=location__AsiaPacific__Singapore)
+
+**Changes detected!**
+
+```diff
+--- old.txt
++++ new.txt
+@@ -65,10 +65,6 @@
+ Latest news
+ Chairman and CEO Letter to Shareholders
+ Learn more
+-Thank you for your interest in JPMorganChase.
+-We are performing maintenance to improve your experience. During this time, some features of the career site, including submitting an application, may be temporarily unavailable.
+-Please check back soon.
+-Thank you for your understanding!
+ Careers
+ Explore Opportunities
+ Programs
+```
+
+---
+
 ## 2026-12-18 13:44:58
 
 ### [https://stripe.com/jobs/search?office_locations=Asia+Pacific--Singapore&tags=University](https://stripe.com/jobs/search?office_locations=Asia+Pacific--Singapore&tags=University)

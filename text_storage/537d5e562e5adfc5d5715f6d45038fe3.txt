@@ -87,6 +87,7 @@ London
 New York
 Hong Kong
 Singapore
+Oklahoma
 Austin
 Chicago
 Singapore
@@ -160,6 +161,7 @@ London
 New York
 Hong Kong
 Singapore
+Oklahoma
 Austin
 Chicago
 Singapore
