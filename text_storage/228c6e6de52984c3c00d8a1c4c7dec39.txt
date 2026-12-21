@@ -65,10 +65,6 @@ Media contacts
 Latest news
 Chairman and CEO Letter to Shareholders
 Learn more
-Thank you for your interest in JPMorganChase.
-We are performing maintenance to improve your experience. During this time, some features of the career site, including submitting an application, may be temporarily unavailable.
-Please check back soon.
-Thank you for your understanding!
 Careers
 Explore Opportunities
 Programs
@@ -187,11 +183,6 @@ Full-Time
 prev
 next
 School Programs & Apprenticeships
-Customer Service Apprenticeship
-United Kingdom
-Kickstart your customer service career alongside experts in the retail finance sector as you pursue an industry-recognised qualification.
-View role details
-School Programs & Apprenticeships
 Traineeship Program in Sydney
 Australia
 Launch a dynamic career in this two-year professional training program that offers top business development resources and global reach.
@@ -215,6 +206,11 @@ School Programs & Apprenticeships
 Software Engineering Apprenticeship
 United Kingdom
 Start your career in technology and earn your degree in BSc Software Development on this four year program. You will learn in a hands-on environment what it’s like to be part of a team working with and developing new cutting edge technologies.
+View role details
+School Programs & Apprenticeships
+Customer Service Apprenticeship
+United Kingdom
+Kickstart your customer service career alongside experts in the retail finance sector as you pursue an industry-recognised qualification.
 View role details
 School Programs & Apprenticeships
 Technology Degree Apprenticeship Program
