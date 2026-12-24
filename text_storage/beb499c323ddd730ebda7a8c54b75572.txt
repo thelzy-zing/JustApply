@@ -2,10 +2,9 @@ Meta Careers
 Skip to main content
 Jobs
 Teams
-Career Programs
-Working at Meta
-Blog
-Podcasts
+Culture
+Hiring process
+Employee stories
 Meta AI
 Get personalized job recommendations from AI
 The Meta AI recruiting assistant can recommend jobs based on your resume, location, and role preferences.
@@ -38,6 +37,13 @@ Singapore
 Apply filters
 Clear filters
 Search by technology, team, location, or ref. code
+Research Scientist Intern - Multimodal Interaction and Generation (PhD)
+Singapore
+AI Research
+Internship - PhD
+University Grad - PhD & Postdoc
+Artificial Intelligence
+Machine Learning
 Software Engineer Intern, Machine Learning (PhD)
 Singapore
 Internship - PhD
@@ -62,13 +68,6 @@ Research Scientist Intern, Video Recommendations (PhD)
 Singapore
 AI Research
 Research
-Research Scientist Intern, MSL - Multimodal Interaction and Generation (PhD)
-Singapore
-AI Research
-Internship - PhD
-University Grad - PhD & Postdoc
-Artificial Intelligence
-Machine Learning
 Research Scientist Intern, Muse Post-Training & Flywheel (PhD)
 Singapore
 AI Research
@@ -102,40 +101,41 @@ Software Engineering
 Engineering
 Machine Learning
 Page 1 of 1
-Job Search
-Technology Teams
-Technology Teams
-Artificial Intelligence
+Job search
+AI opportunities
+AI opportunities
+Full-time research
+Postdoctoral research
+Research internships
+AI Mentorship Program
+AI research assistant
+Technology teams
+Technology teams
+Artificial intelligence
 Creative
 Infrastructure
-Metaverse and Wearables
-Product and Program Management
-Research and Data
+Metaverse and wearables
+Product and technical program management
+Research and data
 Security
-Software Engineering
-Business Teams
-Business Teams
-Business Operations
+Software engineering
+Business teams
+Business teams
+Business operations
 Partnerships
-Career Programs
-Career Programs
-Research
-Accelerate Eng Talent
-Students and Grads
-Rotational Programs
-Working at Meta
-Working at Meta
-Accessiblity and Engagement
-Benefits
-Culture
-Hiring Process
+Career programs
+Career programs
+Student and grad programs
+Rotational Product Management
+Rotational Network Engineering
+Culture at Meta
+Hiring process
+Employee stories
 My account
 My account
 Career profile
 Account settings
 Messages
-Meta Careers Blog
-Meta Tech Podcasts
 About us
 About us
 About Meta
@@ -147,7 +147,7 @@ Community Standards
 Data Policy
 Terms
 Cookie Policy
-Equal Employment Opportunity
+Equal employment opportunity
 Meta is proud to be an Equal Employment Opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, political views or activity, or other applicable legally protected characteristics. You may view our Equal Employment Opportunity notice
 here
 .

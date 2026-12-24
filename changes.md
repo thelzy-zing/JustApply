@@ -1,4 +1,269 @@
 
+## 2026-12-24 14:44:55
+
+### [https://www.janestreet.com/join-jane-street/open-roles/?type=internship&location=singapore](https://www.janestreet.com/join-jane-street/open-roles/?type=internship&location=singapore)
+
+**Changes detected!**
+
+```diff
+--- old.txt
++++ new.txt
+@@ -88,8 +88,8 @@
+ New York
+ Singapore
+ Oklahoma
++Chicago
+ Austin
+-Chicago
+ Singapore
+ DEPARTMENT
+ All Departments
+@@ -162,8 +162,8 @@
+ New York
+ Singapore
+ Oklahoma
++Chicago
+ Austin
+-Chicago
+ Singapore
+ DEPARTMENT
+ All Departments
+```
+
+---
+### [https://www.metacareers.com/jobs?offices[0]=Singapore&roles[0]=Internship](https://www.metacareers.com/jobs?offices[0]=Singapore&roles[0]=Internship)
+
+**Changes detected!**
+
+```diff
+--- old.txt
++++ new.txt
+@@ -2,10 +2,9 @@
+ Skip to main content
+ Jobs
+ Teams
+-Career Programs
+-Working at Meta
+-Blog
+-Podcasts
++Culture
++Hiring process
++Employee stories
+ Meta AI
+ Get personalized job recommendations from AI
+ The Meta AI recruiting assistant can recommend jobs based on your resume, location, and role preferences.
+@@ -38,6 +37,13 @@
+ Apply filters
+ Clear filters
+ Search by technology, team, location, or ref. code
++Research Scientist Intern - Multimodal Interaction and Generation (PhD)
++Singapore
++AI Research
++Internship - PhD
++University Grad - PhD & Postdoc
++Artificial Intelligence
++Machine Learning
+ Software Engineer Intern, Machine Learning (PhD)
+ Singapore
+ Internship - PhD
+@@ -62,13 +68,6 @@
+ Singapore
+ AI Research
+ Research
+-Research Scientist Intern, MSL - Multimodal Interaction and Generation (PhD)
+-Singapore
+-AI Research
+-Internship - PhD
+-University Grad - PhD & Postdoc
+-Artificial Intelligence
+-Machine Learning
+ Research Scientist Intern, Muse Post-Training & Flywheel (PhD)
+ Singapore
+ AI Research
+@@ -102,40 +101,41 @@
+ Engineering
+ Machine Learning
+ Page 1 of 1
+-Job Search
+-Technology Teams
+-Technology Teams
+-Artificial Intelligence
++Job search
++AI opportunities
++AI opportunities
++Full-time research
++Postdoctoral research
++Research internships
++AI Mentorship Program
++AI research assistant
++Technology teams
++Technology teams
++Artificial intelligence
+ Creative
+ Infrastructure
+-Metaverse and Wearables
+-Product and Program Management
+-Research and Data
++Metaverse and wearables
++Product and technical program management
++Research and data
+ Security
+-Software Engineering
+-Business Teams
+-Business Teams
+-Business Operations
++Software engineering
++Business teams
++Business teams
++Business operations
+ Partnerships
+-Career Programs
+-Career Programs
+-Research
+-Accelerate Eng Talent
+-Students and Grads
+-Rotational Programs
+-Working at Meta
+-Working at Meta
+-Accessiblity and Engagement
+-Benefits
+-Culture
+-Hiring Process
++Career programs
++Career programs
++Student and grad programs
++Rotational Product Management
++Rotational Network Engineering
++Culture at Meta
++Hiring process
++Employee stories
+ My account
+ My account
+ Career profile
+ Account settings
+ Messages
+-Meta Careers Blog
+-Meta Tech Podcasts
+ About us
+ About us
+ About Meta
+@@ -147,7 +147,7 @@
+ Data Policy
+ Terms
+ Cookie Policy
+-Equal Employment Opportunity
++Equal employment opportunity
+ Meta is proud to be an Equal Employment Opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, political views or activity, or other applicable legally protected characteristics. You may view our Equal Employment Opportunity notice
+ here
+ .
+```
+
+---
+### [https://jobs.apple.com/en-us/search?location=singapore-SGP&team=internships-STDNT-INTRN](https://jobs.apple.com/en-us/search?location=singapore-SGP&team=internships-STDNT-INTRN)
+
+**Changes detected!**
+
+```diff
+--- old.txt
++++ new.txt
+@@ -2,7 +2,7 @@
+ Apple
+ Store
+ Shop
+-Shop Gifts
++Shop the Latest
+ Mac
+ iPad
+ iPhone
+@@ -256,6 +256,12 @@
+ Apple Account and Password
+ Billing & Subscriptions
+ Accessibility
++Quick Links
++Find a Store
++Apple Vision Pro
++AirPods
++Apple Intelligence
++Apple Trade In
+ 0
+ +
+ Please enable Javascript in your browser for best experience.
+```
+
+---
+### [https://www.citadel.com/careers/open-opportunities?experience-filter=internships&loca tion-filter=singapore&selected-job-sections=388,389,387,390&current_page=1&sort_order=DESC&per_page=10&action=careers_listing_filter](https://www.citadel.com/careers/open-opportunities?experience-filter=internships&loca tion-filter=singapore&selected-job-sections=388,389,387,390&current_page=1&sort_order=DESC&per_page=10&action=careers_listing_filter)
+
+**Changes detected!**
+
+```diff
+--- old.txt
++++ new.txt
+@@ -5,7 +5,7 @@
+ Verification successful. Waiting for www.citadel.com to respond
+ Enable JavaScript and cookies to continue
+ Ray ID:
+-a6e824680cae7b78
++a6f06175decc7ae9
+ Performance and Security by
+ Cloudflare
+ Privacy
+```
+
+---
+### [https://opengovernmentproducts.recruitee.com/?jobs-c88dea0d%5Bcountry%5D%5B%5D=SG&jobs-c88dea0d%5Bcity%5D%5B%5D=Singapore&jobs-c88dea0d%5Btab%5D=Software%20Engineering](https://opengovernmentproducts.recruitee.com/?jobs-c88dea0d%5Bcountry%5D%5B%5D=SG&jobs-c88dea0d%5Bcity%5D%5B%5D=Singapore&jobs-c88dea0d%5Btab%5D=Software%20Engineering)
+
+**Changes detected!**
+
+```diff
+--- old.txt
++++ new.txt
+@@ -5,7 +5,7 @@
+ Verification successful. Waiting for careers.open.gov.sg to respond
+ Enable JavaScript and cookies to continue
+ Ray ID:
+-a6e824cd39c4cf48
++a6f061de5a2acf61
+ Performance and Security by
+ Cloudflare
+ Privacy
+```
+
+---
+### [https://careers.jpmorgan.com/us/en/students/programs?search=&tags=location__AsiaPacific__Singapore](https://careers.jpmorgan.com/us/en/students/programs?search=&tags=location__AsiaPacific__Singapore)
+
+**Changes detected!**
+
+```diff
+--- old.txt
++++ new.txt
+@@ -183,11 +183,6 @@
+ prev
+ next
+ School Programs & Apprenticeships
+-Customer Service Apprenticeship
+-United Kingdom
+-Kickstart your customer service career alongside experts in the retail finance sector as you pursue an industry-recognised qualification.
+-View role details
+-School Programs & Apprenticeships
+ Traineeship Program in Sydney
+ Australia
+ Launch a dynamic career in this two-year professional training program that offers top business development resources and global reach.
+@@ -211,6 +206,11 @@
+ Software Engineering Apprenticeship
+ United Kingdom
+ Start your career in technology and earn your degree in BSc Software Development on this four year program. You will learn in a hands-on environment what it’s like to be part of a team working with and developing new cutting edge technologies.
++View role details
++School Programs & Apprenticeships
++Customer Service Apprenticeship
++United Kingdom
++Kickstart your customer service career alongside experts in the retail finance sector as you pursue an industry-recognised qualification.
+ View role details
+ School Programs & Apprenticeships
+ Technology Degree Apprenticeship Program
+```
+
+---
+
 ## 2026-12-23 14:45:09
 
 ### [https://stripe.com/jobs/search?office_locations=Asia+Pacific--Singapore&tags=University](https://stripe.com/jobs/search?office_locations=Asia+Pacific--Singapore&tags=University)
