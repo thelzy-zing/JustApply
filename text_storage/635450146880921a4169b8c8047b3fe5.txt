@@ -5,7 +5,7 @@ This website uses a security service to protect against malicious bots. This pag
 Verification successful. Waiting for www.citadel.com to respond
 Enable JavaScript and cookies to continue
 Ray ID:
-a6f893cf0b10accf
+a7009e09eb10eb30
 Performance and Security by
 Cloudflare
 Privacy
