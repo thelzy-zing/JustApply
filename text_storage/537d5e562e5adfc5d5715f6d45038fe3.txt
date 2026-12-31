@@ -83,13 +83,13 @@ Co-Op
 Internship
 LOCATION
 All Locations
-Hong Kong
 London
 New York
+Hong Kong
 Singapore
 Oklahoma
-Chicago
 Austin
+Chicago
 Singapore
 DEPARTMENT
 All Departments
@@ -157,13 +157,13 @@ Co-Op
 Internship
 LOCATION
 All Locations
-Hong Kong
 London
 New York
+Hong Kong
 Singapore
 Oklahoma
-Chicago
 Austin
+Chicago
 Singapore
 DEPARTMENT
 All Departments
