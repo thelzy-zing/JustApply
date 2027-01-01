@@ -1,4 +1,165 @@
 
+## 2027-01-01 15:42:26
+
+### [https://stripe.com/jobs/search?office_locations=Asia+Pacific--Singapore&tags=University](https://stripe.com/jobs/search?office_locations=Asia+Pacific--Singapore&tags=University)
+
+**Changes detected!**
+
+```diff
+--- old.txt
++++ new.txt
+@@ -13,7 +13,8 @@
+ Teams
+ Office location
+ Role type
+-0 filters
++0
++filters
+ selected
+ Clear all filters
+ AI Engineer
+@@ -208,4 +209,6 @@
+ (
+ English
+ )
+-© 2026 Stripe, LLC.
++©
++2027
++Stripe, LLC.
+```
+
+---
+### [https://www.janestreet.com/join-jane-street/open-roles/?type=internship&location=singapore](https://www.janestreet.com/join-jane-street/open-roles/?type=internship&location=singapore)
+
+**Changes detected!**
+
+```diff
+--- old.txt
++++ new.txt
+@@ -237,7 +237,7 @@
+ |
+ Fraud and Impersonation Warnings
+ Jane Street is an Equal Opportunity Employer
+-© 2026 Jane Street Group, LLC. All rights reserved. Services are provided in the U.S. by Jane Street Capital, LLC and Jane Street Execution Services, LLC, each of which is a SEC-registered broker
++© 2027 Jane Street Group, LLC. All rights reserved. Services are provided in the U.S. by Jane Street Capital, LLC and Jane Street Execution Services, LLC, each of which is a SEC-registered broker
+ dealer and member of FINRA (
+ www.finra.org
+ ). Regulated activities are undertaken in Europe by Jane Street Financial Limited, an investment firm authorized and regulated by the U.K. Financial
+```
+
+---
+### [https://www.metacareers.com/jobs?offices[0]=Singapore&roles[0]=Internship](https://www.metacareers.com/jobs?offices[0]=Singapore&roles[0]=Internship)
+
+**Changes detected!**
+
+```diff
+--- old.txt
++++ new.txt
+@@ -37,18 +37,18 @@
+ Apply filters
+ Clear filters
+ Search by technology, team, location, or ref. code
++Software Engineer Intern, Machine Learning (PhD)
++Singapore
++Internship - PhD
++Software Engineering
++Engineering
++Machine Learning
+ Research Scientist Intern - Multimodal Interaction and Generation (PhD)
+ Singapore
+ AI Research
+ Internship - PhD
+ University Grad - PhD & Postdoc
+ Artificial Intelligence
+-Machine Learning
+-Software Engineer Intern, Machine Learning (PhD)
+-Singapore
+-Internship - PhD
+-Software Engineering
+-Engineering
+ Machine Learning
+ Research Scientist Intern, Generative Recommendation (PhD)
+ Singapore
+```
+
+---
+### [https://www.squarepoint-capital.com/open-opportunities?id=6212106](https://www.squarepoint-capital.com/open-opportunities?id=6212106)
+
+**Changes detected!**
+
+```diff
+--- old.txt
++++ new.txt
+@@ -391,7 +391,4 @@
+ Close cookie preferences banner
+ I agree to all cookie use
+ Cookie Preferences
+-©
+-2026
+-Squarepoint
+-. All Rights Reserved.
++© 2027 Squarepoint. All Rights Reserved.
+```
+
+---
+### [https://www.citadel.com/careers/open-opportunities?experience-filter=internships&loca tion-filter=singapore&selected-job-sections=388,389,387,390&current_page=1&sort_order=DESC&per_page=10&action=careers_listing_filter](https://www.citadel.com/careers/open-opportunities?experience-filter=internships&loca tion-filter=singapore&selected-job-sections=388,389,387,390&current_page=1&sort_order=DESC&per_page=10&action=careers_listing_filter)
+
+**Changes detected!**
+
+```diff
+--- old.txt
++++ new.txt
+@@ -5,7 +5,7 @@
+ Verification successful. Waiting for www.citadel.com to respond
+ Enable JavaScript and cookies to continue
+ Ray ID:
+-a72a33ee5b469007
++a732a0abaa06ec23
+ Performance and Security by
+ Cloudflare
+ Privacy
+```
+
+---
+### [https://opengovernmentproducts.recruitee.com/?jobs-c88dea0d%5Bcountry%5D%5B%5D=SG&jobs-c88dea0d%5Bcity%5D%5B%5D=Singapore&jobs-c88dea0d%5Btab%5D=Software%20Engineering](https://opengovernmentproducts.recruitee.com/?jobs-c88dea0d%5Bcountry%5D%5B%5D=SG&jobs-c88dea0d%5Bcity%5D%5B%5D=Singapore&jobs-c88dea0d%5Btab%5D=Software%20Engineering)
+
+**Changes detected!**
+
+```diff
+--- old.txt
++++ new.txt
+@@ -5,7 +5,7 @@
+ Verification successful. Waiting for careers.open.gov.sg to respond
+ Enable JavaScript and cookies to continue
+ Ray ID:
+-a72a34565f139bd0
++a732a1148f960d8d
+ Performance and Security by
+ Cloudflare
+ Privacy
+```
+
+---
+### [https://careers.jpmorgan.com/us/en/students/programs?search=&tags=location__AsiaPacific__Singapore](https://careers.jpmorgan.com/us/en/students/programs?search=&tags=location__AsiaPacific__Singapore)
+
+**Changes detected!**
+
+```diff
+--- old.txt
++++ new.txt
+@@ -283,7 +283,7 @@
+ Global Financial Crimes Compliance
+ JPMorgan Chase & Co. is an Equal Opportunity Employer, including Disability/Veterans.
+ ©
+-2026
++2027
+ JPMorgan Chase & Co. All rights reserved.
+ You are now leaving JPMorganChase
+ JPMorganChase's website terms, privacy and security policies don't apply to the site or app you're about to visit. Please review its website terms, privacy and security policies to see how they apply to you. JPMorganChase isn't responsible for (and doesn't provide) any products, services or content at this third-party site or app, except for products and services that explicitly carry the JPMorganChase name.
+```
+
+---
+
 ## 2026-12-31 15:10:05
 
 ### [https://www.janestreet.com/join-jane-street/open-roles/?type=internship&location=singapore](https://www.janestreet.com/join-jane-street/open-roles/?type=internship&location=singapore)
